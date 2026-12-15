@@ -9,15 +9,14 @@
   <a href="mailto:emarya091@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
 
-## 👩‍💻 Sobre mim
+## Sobre mim
 
-- 💼 **Analista de Sistemas Júnior** no **Grupo BTZ**
-- 🎓 Cursando **Sistemas de Informação** na UTFPR
-- 🛠️ Técnica em Desenvolvimento de Sistemas
-- 🌱 Estudando **Python**
-- 📍 Londrina, Paraná
+- **Analista de Sistemas Júnior** no **Grupo BTZ**
+- Cursando **Sistemas de Informação** na UTFPR
+- Técnica em Desenvolvimento de Sistemas
+- Londrina, Paraná
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -28,6 +27,6 @@
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## 📚 Em estudo
+## Em estudo
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
