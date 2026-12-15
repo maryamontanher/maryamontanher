@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou a Marya Eduarda 👋</h1>
+<h1 align="center">Olá, eu sou a Marya Montanher!</h1>
 
 <p align="center">
   Analista de Sistemas Júnior no Grupo BTZ · Estudante de Sistemas de Informação na UTFPR
