@@ -13,7 +13,7 @@
 
 - **Analista de Sistemas Júnior** no **Grupo BTZ**
 - Cursando **Sistemas de Informação** na UTFPR
-- Técnica em Desenvolvimento de Sistemas
+- Técnica em Desenvolvimento de Sistemas pela Etec
 - Londrina, Paraná
 
 ## Tecnologias
